@@ -178,7 +178,7 @@ done
  
 
 %changelog
-* Thu Dec 08  2026 Udo Seidel <udoseidel@gmx.de> 8.37.0-1
+* Thu Dec 03 2026 Udo Seidel <udoseidel@gmx.de> 8.37.0-1
 - Additional small tweaks, bug fixes, and performance enhancements. Thanks for using Signal!
 
 * Thu Nov 19 2026 Udo Seidel <udoseidel@gmx.de> 8.36.0-1
