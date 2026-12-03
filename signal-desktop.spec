@@ -1,5 +1,5 @@
 Name:		signal-desktop
-Version:	8.36.0
+Version:	8.37.0
 Release:	1%{?dist}
 Summary:	Private messaging from your desktop
 License:	GPLv3
@@ -178,6 +178,9 @@ done
  
 
 %changelog
+* Thu Dec 08  2026 Udo Seidel <udoseidel@gmx.de> 8.37.0-1
+- Additional small tweaks, bug fixes, and performance enhancements. Thanks for using Signal!
+
 * Thu Nov 19 2026 Udo Seidel <udoseidel@gmx.de> 8.36.0-1
 - Your top stickers now have a place to remain stuck. Add any sticker pack to your list of favorites so it's easy to stick with the ones you love.
 
