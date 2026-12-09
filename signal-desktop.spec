@@ -2,7 +2,7 @@ Name:		signal-desktop
 Version:	8.37.0
 Release:	1%{?dist}
 Summary:	Private messaging from your desktop
-License:	GPLv3
+License:	AGPL-3.0-only
 URL:		https://github.com/signalapp/Signal-Desktop/
 
 Source0:	https://github.com/signalapp/Signal-Desktop/archive/v%{version}.tar.gz
@@ -93,9 +93,9 @@ curl -sfL -o- "https://raw.githubusercontent.com/nvm-sh/nvm/v${NVM_VERSION}/inst
 # shellcheck disable=SC1091
 . $NVM_DIR/nvm.sh
 nvm install "$NODE_VERSION"
-nvm alias "$NODE_VERSION"
+nvm alias default "$NODE_VERSION"
 nvm use "$NODE_VERSION"
-export NODE_PATH=$NVM_DIR/v$NODE_VERSION/lib/node_modules
+export NODE_PATH=$NVM_DIR/versions/node/v$NODE_VERSION/lib/node_modules
 export PATH="$NVM_DIR/versions/node/v$NODE_VERSION/bin:$PATH"
 
 # Install pnpm
