@@ -1,5 +1,5 @@
 Name:		signal-desktop
-Version:	8.37.0
+Version:	8.38.0
 Release:	1%{?dist}
 Summary:	Private messaging from your desktop
 License:	AGPL-3.0-only
@@ -178,6 +178,9 @@ done
  
 
 %changelog
+* Fri Dec 11 2026 Udo Seidel <udoseidel@gmx.de> 8.38.0-1
+- Handful of bug fixes to keep your app running smoothly. More exciting changes on the horizon!
+
 * Thu Dec 03 2026 Udo Seidel <udoseidel@gmx.de> 8.37.0-1
 - Additional small tweaks, bug fixes, and performance enhancements. Thanks for using Signal!
 
