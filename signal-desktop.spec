@@ -1,6 +1,6 @@
 Name:		signal-desktop
 Version:	8.38.0
-Release:	1%{?dist}
+Release:	2%{?dist}
 Summary:	Private messaging from your desktop
 License:	AGPL-3.0-only
 URL:		https://github.com/signalapp/Signal-Desktop/
@@ -9,7 +9,7 @@ Source0:	https://github.com/signalapp/Signal-Desktop/archive/v%{version}.tar.gz
 Source1:	backbone+1.6.0.patch
 Source2:	nan+2.22.2.patch
 
-BuildRequires: binutils git gcc gcc-c++ openssl-devel bsdtar jq zlib xz ca-certificates git-lfs ruby-devel python-unversioned-command yarnpkg npm python3 libxcrypt-compat vips-devel pulseaudio-libs jq
+BuildRequires: binutils git gcc gcc-c++ openssl-devel bsdtar jq zlib xz ca-certificates git-lfs ruby-devel python-unversioned-command npm python3 libxcrypt-compat vips-devel pulseaudio-libs jq
 
 # new for AARCH64 builds
 %ifarch aarch64
@@ -178,6 +178,9 @@ done
  
 
 %changelog
+* Tue Dec 15 2026 Udo Seidel <udoseidel@gmx.de> 8.38.0-2
+- removed yarnpkg from build dependencies 
+
 * Fri Dec 11 2026 Udo Seidel <udoseidel@gmx.de> 8.38.0-1
 - Handful of bug fixes to keep your app running smoothly. More exciting changes on the horizon!
 
