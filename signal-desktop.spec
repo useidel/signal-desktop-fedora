@@ -1,5 +1,5 @@
 Name:		signal-desktop
-Version:	8.39.0
+Version:	8.39.1
 Release:	1%{?dist}
 Summary:	Private messaging from your desktop
 License:	AGPL-3.0-only
@@ -178,8 +178,12 @@ done
  
 
 %changelog
+* Thu Dec 17 2026 Udo Seidel <udoseidel@gmx.de> 8.39.1-1
+- see below
+
 * Thu Dec 17 2026 Udo Seidel <udoseidel@gmx.de> 8.39.0-1
 - weaks, bug fixes, and performance enhancements. Keep on texting, calling, and video chatting as usual. 
+
 * Tue Dec 15 2026 Udo Seidel <udoseidel@gmx.de> 8.38.0-2
 - removed yarnpkg from build dependencies 
 
