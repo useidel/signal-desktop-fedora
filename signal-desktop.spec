@@ -1,5 +1,5 @@
 Name:		signal-desktop
-Version:	8.39.1
+Version:	8.39.2
 Release:	1%{?dist}
 Summary:	Private messaging from your desktop
 License:	AGPL-3.0-only
@@ -178,6 +178,9 @@ done
  
 
 %changelog
+* Fri Dec 18 2026 Udo Seidel <udoseidel@gmx.de> 8.39.2-1
+- see below
+
 * Thu Dec 17 2026 Udo Seidel <udoseidel@gmx.de> 8.39.1-1
 - see below
 
