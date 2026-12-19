@@ -1,6 +1,6 @@
 Name:		signal-desktop
 Version:	8.39.3
-Release:	1%{?dist}
+Release:	2%{?dist}
 Summary:	Private messaging from your desktop
 License:	AGPL-3.0-only
 URL:		https://github.com/signalapp/Signal-Desktop/
@@ -118,7 +118,7 @@ sed -i 's/verifyDepsBeforeRun: prompt/verifyDepsBeforeRun: warn/g' pnpm-workspac
 %ifarch aarch64
 BUILD_ARCH="arm64"
 sed -i 's/"target": "deb"/"target": "rpm"/g' package.json
-sed -i 's/deb/rpm/g' scripts/prepare_linux_build.mjs
+sed -i 's/deb/rpm/g' scripts/prepare_linux_build.mts
 pnpm run prepare-linux-build rpm "$BUILD_ARCH" 
 %else
 pnpm run prepare-linux-build 
@@ -178,6 +178,9 @@ done
  
 
 %changelog
+* Sat Dec 19 2026 Udo Seidel <udoseidel@gmx.de> 8.39.3-2
+- fix the AARCH64 build which fails due to changes in the upstream code
+
 * Sat Dec 19 2026 Udo Seidel <udoseidel@gmx.de> 8.39.3-1
 - see below
 
